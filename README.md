@@ -23,6 +23,12 @@ Daneben liegt eine `.sha256`-Datei, mit der man prüfen kann, ob die Datei unver
    - **vom Android-Handy** mit einer App wie *Bugjaeger* oder *Wear Installer 2*, oder
    - **vom PC** mit `adb connect <IP:Port>` und danach `adb install WearClaude.apk`.
 
+## Updates
+
+Ab Version 1.1.0 sucht die App selbst nach neuen Versionen. Gibt es eine, steht oben in der Liste **„Update installieren“**.
+Vor der Installation prüft die App Prüfsumme, Paketname, Versionsnummer und Signatur. Beim ersten Update fragt die Uhr
+einmalig, ob WearClaude Apps installieren darf.
+
 ## Funktionsweise
 
 Claude Code meldet seine Ereignisse über Hooks an einen eigenen, passwortgeschützten Relay-Server (Cloudflare Worker).
